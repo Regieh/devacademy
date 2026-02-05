@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio Raphael - Mahasiswa berbakat dengan passion dalam teknologi dan desain" />
+    
+    <title>Raphael | Mahasiswa</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <header>
+        <img src="logo2.png" alt="RAP Logo" width="60" height="60" />
+        
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="project.html">Projek</a>
+            <a href="about.html">About</a>
+        </nav>
+        
+        <div class="hamburger" onclick="toggleMobileMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <nav>
+            <a href="index.html" onclick="toggleMobileMenu()">Home</a>
+            <a href="project.html" onclick="toggleMobileMenu()">Projek</a>
+            <a href="about.html" onclick="toggleMobileMenu()">About</a>
+        </nav>
+    </div>
+    
+    <main>
+        <section class="hero">
+            <h1>Hi, Saya Raphael</h1>
+            <p>
+                Seorang mahasiswa yang passionate tentang teknologi, desain, dan inovasi. 
+                Saya percaya bahwa kreativitas dan teknologi dapat menciptakan solusi yang 
+                bermakna untuk masa depan.
+            </p>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                <a href="project.html" class="btn btn-primary">Lihat Projek</a>
+                <a href="about.html" class="btn btn-secondary">Tentang Saya</a>
+            </div>
+        </section>
+        
+        <section class="content-section">
+            <h2>Projek Unggulan</h2>
+            <p style="font-size: 18px; margin-bottom: 48px;">
+                Beberapa projek yang telah saya kerjakan dengan dedikasi dan passion.
+            </p>
+            
+            <div class="project-grid">
+                <div class="project-card">
+                    <div style="width: 100%; height: 240px; background: linear-gradient(135deg, #FF6B35, #004E89); display: flex; align-items: center; justify-content: center; color: white; font-size: 20px; font-weight: 600;">
+                        Project Image
+                    </div>
+                    <div class="project-content">
+                        <h3>Nama Projek 1</h3>
+                        <p>Deskripsi singkat tentang projek pertama yang menunjukkan kemampuan dan kreativitas dalam menyelesaikan masalah.</p>
+                        <div class="project-tags">
+                            <span class="tag">Web Design</span>
+                            <span class="tag">UI/UX</span>
+                        </div>
+                        <a href="project.html" class="btn-primary" style="padding: 12px 24px; display: inline-block; text-decoration: none;">Lihat Detail →</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div style="width: 100%; height: 240px; background: linear-gradient(135deg, #1FAD9F, #004E89); display: flex; align-items: center; justify-content: center; color: white; font-size: 20px; font-weight: 600;">
+                        Project Image
+                    </div>
+                    <div class="project-content">
+                        <h3>Nama Projek 2</h3>
+                        <p>Deskripsi singkat tentang projek kedua yang menampilkan keterampilan teknis dan pemikiran inovatif.</p>
+                        <div class="project-tags">
+                            <span class="tag">Development</span>
+                            <span class="tag">React</span>
+                        </div>
+                        <a href="project.html" class="btn-primary" style="padding: 12px 24px; display: inline-block; text-decoration: none;">Lihat Detail →</a>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div style="width: 100%; height: 240px; background: linear-gradient(135deg, #FF6B35, #1FAD9F); display: flex; align-items: center; justify-content: center; color: white; font-size: 20px; font-weight: 600;">
+                        Project Image
+                    </div>
+                    <div class="project-content">
+                        <h3>Nama Projek 3</h3>
+                        <p>Deskripsi singkat tentang projek ketiga yang mencerminkan dedikasi dan perhatian terhadap detail.</p>
+                        <div class="project-tags">
+                            <span class="tag">Design</span>
+                            <span class="tag">Branding</span>
+                        </div>
+                        <a href="project.html" class="btn-primary" style="padding: 12px 24px; display: inline-block; text-decoration: none;">Lihat Detail →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="content-section text-center" style="background: var(--bg-secondary); padding: 64px 48px; border-radius: 16px; margin-top: 96px;">
+            <h2 style="margin-bottom: 16px;">Mari Berkolaborasi</h2>
+            <p style="font-size: 18px; margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Tertarik untuk bekerja sama atau ingin tahu lebih lanjut tentang saya? 
+                Jangan ragu untuk menghubungi!
+            </p>
+            <a href="about.html" class="btn btn-primary">Hubungi Saya</a>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 Raphael. All rights reserved.</p>
+        <p style="margin-top: 8px;">Built with passion and dedication</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

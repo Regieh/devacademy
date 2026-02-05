@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tentang Raphael - Mahasiswa passionate dalam teknologi dan desain" />
+    
+    <title>About | Raphael | Mahasiswa</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <header>
+        <img src="logo2.png" alt="RAP Logo" width="60" height="60" />
+        
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="project.html">Projek</a>
+            <a href="about.html" class="active">About</a>
+        </nav>
+        
+        <div class="hamburger" onclick="toggleMobileMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <nav>
+            <a href="index.html" onclick="toggleMobileMenu()">Home</a>
+            <a href="project.html" onclick="toggleMobileMenu()">Projek</a>
+            <a href="about.html" onclick="toggleMobileMenu()">About</a>
+        </nav>
+    </div>
+    
+    <main>
+        <section class="hero" style="min-height: 40vh;">
+            <h1>Tentang Saya</h1>
+            <p>
+                Seorang mahasiswa yang terus belajar dan berkembang dalam dunia teknologi, 
+                desain, dan inovasi digital.
+            </p>
+        </section>
+        
+        <section class="content-section">
+            <div class="about-container">
+                <!-- Profile Image Section -->
+                <div>
+                    <div style="width: 100%; aspect-ratio: 4/5; background: linear-gradient(135deg, #FF6B35, #004E89); border-radius: 16px; display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; font-weight: 600; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);">
+                        Profile Photo
+                    </div>
+                </div>
+                
+                <!-- About Content -->
+                <div class="about-content">
+                    <h2>Hi, Saya Raphael</h2>
+                    <p>
+                        Saya adalah seorang mahasiswa yang memiliki passion besar dalam dunia teknologi 
+                        dan desain. Perjalanan saya dimulai dari rasa ingin tahu yang mendalam tentang 
+                        bagaimana teknologi dapat mengubah cara kita hidup dan berinteraksi.
+                    </p>
+                    <p>
+                        Dengan fokus pada web development dan UI/UX design, saya terus mengasah 
+                        keterampilan saya melalui berbagai projek dan kolaborasi. Setiap tantangan 
+                        adalah kesempatan untuk belajar dan berkembang.
+                    </p>
+                    <p>
+                        Saya percaya bahwa kombinasi antara kreativitas dan teknologi dapat menciptakan 
+                        solusi yang tidak hanya fungsional, tetapi juga bermakna dan memberikan dampak 
+                        positif bagi banyak orang.
+                    </p>
+                    
+                    <!-- Skills Section -->
+                    <h3 style="margin-top: 48px; margin-bottom: 24px;">Keahlian & Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">HTML5</div>
+                        <div class="skill-item">CSS3</div>
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">React</div>
+                        <div class="skill-item">UI/UX Design</div>
+                        <div class="skill-item">Figma</div>
+                        <div class="skill-item">Photoshop</div>
+                        <div class="skill-item">Illustrator</div>
+                        <div class="skill-item">Git</div>
+                        <div class="skill-item">Responsive Design</div>
+                        <div class="skill-item">Web Development</div>
+                        <div class="skill-item">Graphic Design</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Education & Experience -->
+        <section class="content-section">
+            <h2 style="text-align: center; margin-bottom: 48px;">Pendidikan & Pengalaman</h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px;">
+                <!-- Education Card -->
+                <div style="background: var(--bg-secondary); padding: 32px; border-radius: 16px; border-left: 4px solid var(--accent-primary);">
+                    <h3 style="margin-bottom: 12px;">Pendidikan</h3>
+                    <div style="margin-bottom: 24px;">
+                        <h4 style="font-size: 18px; color: var(--text-primary); margin-bottom: 8px;">Universitas XYZ</h4>
+                        <p style="font-size: 14px; color: var(--accent-tertiary); margin-bottom: 4px;">2022 - Sekarang</p>
+                        <p style="font-size: 16px;">Teknik Informatika / Sistem Informasi</p>
+                    </div>
+                </div>
+                
+                <!-- Experience Card -->
+                <div style="background: var(--bg-secondary); padding: 32px; border-radius: 16px; border-left: 4px solid var(--accent-secondary);">
+                    <h3 style="margin-bottom: 12px;">Pengalaman</h3>
+                    <div style="margin-bottom: 24px;">
+                        <h4 style="font-size: 18px; color: var(--text-primary); margin-bottom: 8px;">Freelance Designer</h4>
+                        <p style="font-size: 14px; color: var(--accent-tertiary); margin-bottom: 4px;">2023 - Sekarang</p>
+                        <p style="font-size: 16px;">Web & Graphic Design</p>
+                    </div>
+                </div>
+                
+                <!-- Achievement Card -->
+                <div style="background: var(--bg-secondary); padding: 32px; border-radius: 16px; border-left: 4px solid var(--accent-tertiary);">
+                    <h3 style="margin-bottom: 12px;">Pencapaian</h3>
+                    <div style="margin-bottom: 24px;">
+                        <h4 style="font-size: 18px; color: var(--text-primary); margin-bottom: 8px;">Berbagai Projek</h4>
+                        <p style="font-size: 14px; color: var(--accent-tertiary); margin-bottom: 4px;">2023 - 2026</p>
+                        <p style="font-size: 16px;">Menyelesaikan 10+ projek sukses</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact CTA -->
+        <section class="content-section text-center" style="background: var(--bg-secondary); padding: 64px 48px; border-radius: 16px; margin-top: 96px;">
+            <h2 style="margin-bottom: 16px;">Mari Terhubung!</h2>
+            <p style="font-size: 18px; margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Saya selalu terbuka untuk diskusi, kolaborasi, atau sekadar ngobrol 
+                tentang teknologi dan desain. Jangan ragu untuk menghubungi saya!
+            </p>
+            <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                <a href="mailto:raphael@email.com" class="btn btn-primary">Email Saya</a>
+                <a href="project.html" class="btn btn-secondary">Lihat Projek</a>
+            </div>
+            
+            <!-- Social Media Links -->
+            <div style="margin-top: 48px; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;">
+                <a href="#" style="color: var(--text-secondary); text-decoration: none; font-weight: 600; transition: color 0.2s;">
+                    LinkedIn
+                </a>
+                <a href="#" style="color: var(--text-secondary); text-decoration: none; font-weight: 600; transition: color 0.2s;">
+                    GitHub
+                </a>
+                <a href="#" style="color: var(--text-secondary); text-decoration: none; font-weight: 600; transition: color 0.2s;">
+                    Instagram
+                </a>
+                <a href="#" style="color: var(--text-secondary); text-decoration: none; font-weight: 600; transition: color 0.2s;">
+                    Twitter
+                </a>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 Raphael. All rights reserved.</p>
+        <p style="margin-top: 8px;">Built with passion and dedication</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
